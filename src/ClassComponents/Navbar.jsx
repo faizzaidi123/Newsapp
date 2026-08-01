@@ -29,7 +29,7 @@ export default class Navbar extends Component {
         <li className="nav-item"><NavLink className="nav-link text-light" to="/Crime" onClick={()=>this.props.changeSearch("")}>Crime</NavLink></li>
         <li className="nav-item"><NavLink className="nav-link text-light" to="/Science" onClick={()=>this.props.changeSearch("")}>Science</NavLink></li>
         <li className="nav-item"><NavLink className="nav-link text-light" to="/Technology" onClick={()=>this.props.changeSearch("")}>Technology</NavLink></li>
-        <li className="nav-item"><NavLink className="nav-link text-light" to="/Entertainment" onClick={()=>this.props.changeSearch("")}>Entertainment</NavLink></li>
+        <li className="nav-item"><NavLink className="nav-link text-light" to="/Entertaiment" onClick={()=>this.props.changeSearch("")}>Entertaiment</NavLink></li>
         <li className="nav-item"><NavLink className="nav-link text-light" to="/Sports" onClick={()=>this.props.changeSearch("")}>Sports</NavLink></li>
         <li className="nav-item dropdown">
           <a className="nav-link text-light dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
